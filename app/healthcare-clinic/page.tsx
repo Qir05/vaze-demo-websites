@@ -175,8 +175,17 @@ export default function HealthcareClinicPage() {
             </div>
           </div>
 
-          <div className="hero-animate-3">
-            <BookingMockup />
+          <div className="hero-animate-3 relative rounded-2xl overflow-hidden min-h-[380px]">
+            <img
+              src="https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&q=80&w=1000"
+              alt="Doctor reviewing patient records in a medical clinic"
+              className="absolute inset-0 w-full h-full object-cover"
+              loading="eager"
+            />
+            <div className="absolute inset-0 bg-gradient-to-br from-teal-950/88 via-emerald-950/75 to-teal-900/60" />
+            <div className="relative z-10 p-6 sm:p-8">
+              <BookingMockup />
+            </div>
           </div>
         </div>
       </section>

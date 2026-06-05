@@ -154,8 +154,17 @@ export default function LoanProcessPage() {
             </div>
           </div>
 
-          <div className="hero-animate-3">
-            <MortgageMockup />
+          <div className="hero-animate-3 relative rounded-2xl overflow-hidden min-h-[380px]">
+            <img
+              src="https://images.unsplash.com/photo-1747037941864-74595e4ff56d?auto=format&fit=crop&q=80&w=1000"
+              alt="Home loan concept with keys, money, and miniature houses"
+              className="absolute inset-0 w-full h-full object-cover"
+              loading="eager"
+            />
+            <div className="absolute inset-0 bg-gradient-to-br from-blue-950/88 via-slate-900/78 to-blue-900/60" />
+            <div className="relative z-10 p-6 sm:p-8">
+              <MortgageMockup />
+            </div>
           </div>
         </div>
       </section>

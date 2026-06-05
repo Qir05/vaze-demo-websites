@@ -193,8 +193,17 @@ export default function CRMAutomationPage() {
             </div>
           </div>
 
-          <div className="hero-animate-3">
-            <PipelineMockup />
+          <div className="hero-animate-3 relative rounded-2xl overflow-hidden min-h-[380px]">
+            <img
+              src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&q=80&w=1000"
+              alt="Business team collaborating around a meeting table"
+              className="absolute inset-0 w-full h-full object-cover"
+              loading="eager"
+            />
+            <div className="absolute inset-0 bg-gradient-to-br from-slate-950/92 via-cyan-950/78 to-blue-950/60" />
+            <div className="relative z-10 p-6 sm:p-8">
+              <PipelineMockup />
+            </div>
           </div>
         </div>
       </section>

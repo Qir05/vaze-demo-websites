@@ -181,8 +181,17 @@ export default function RealEstatePage() {
             </div>
           </div>
 
-          <div className="hero-animate-3">
-            <PropertyMockup />
+          <div className="hero-animate-3 relative rounded-2xl overflow-hidden min-h-[380px]">
+            <img
+              src="https://images.unsplash.com/photo-1741156386380-0236c72eb6f9?auto=format&fit=crop&q=80&w=1000"
+              alt="House keys handed over inside a bright modern home"
+              className="absolute inset-0 w-full h-full object-cover"
+              loading="eager"
+            />
+            <div className="absolute inset-0 bg-gradient-to-br from-violet-950/88 via-purple-950/75 to-indigo-900/60" />
+            <div className="relative z-10 p-6 sm:p-8">
+              <PropertyMockup />
+            </div>
           </div>
         </div>
       </section>

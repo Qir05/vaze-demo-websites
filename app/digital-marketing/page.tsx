@@ -188,8 +188,17 @@ export default function DigitalMarketingPage() {
             </div>
           </div>
 
-          <div className="hero-animate-3">
-            <AnalyticsMockup />
+          <div className="hero-animate-3 relative rounded-2xl overflow-hidden min-h-[380px]">
+            <img
+              src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=1000"
+              alt="Analytics dashboard and charts on a laptop screen"
+              className="absolute inset-0 w-full h-full object-cover"
+              loading="eager"
+            />
+            <div className="absolute inset-0 bg-gradient-to-br from-slate-950/90 via-orange-950/75 to-rose-950/60" />
+            <div className="relative z-10 p-6 sm:p-8">
+              <AnalyticsMockup />
+            </div>
           </div>
         </div>
       </section>
