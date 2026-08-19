@@ -10,6 +10,8 @@ interface IndustryCardProps {
   brand: string
   desc: string
   delay?: number
+  tags?: string[]
+  cta?: string
 }
 
 export function IndustryCard({
@@ -21,6 +23,8 @@ export function IndustryCard({
   brand,
   desc,
   delay = 0,
+  tags,
+  cta = 'View Demo',
 }: IndustryCardProps) {
   return (
     <ScrollReveal delay={delay} scale>
@@ -47,9 +51,21 @@ export function IndustryCard({
             {brand}
           </div>
           <h3 className="text-white font-bold text-lg mb-2 leading-tight">{title}</h3>
-          <p className="text-white/65 text-sm leading-relaxed mb-4 line-clamp-2">{desc}</p>
+          <p className="text-white/65 text-sm leading-relaxed mb-3 line-clamp-2">{desc}</p>
+          {tags && tags.length > 0 && (
+            <div className="flex flex-wrap gap-1.5 mb-4">
+              {tags.map((t) => (
+                <span
+                  key={t}
+                  className="text-[10px] font-semibold text-white/80 bg-white/10 border border-white/15 px-2 py-0.5 rounded-full"
+                >
+                  {t}
+                </span>
+              ))}
+            </div>
+          )}
           <div className="text-white text-sm font-semibold bg-white/12 border border-white/20 px-4 py-2 rounded-xl inline-block group-hover:bg-white/22 transition-colors backdrop-blur-sm">
-            View Demo
+            {cta}
           </div>
         </div>
       </Link>

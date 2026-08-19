@@ -129,7 +129,7 @@ export default function LawFirmPage() {
         <ScrollReveal className="relative z-10 max-w-3xl mx-auto px-4 sm:px-6 text-center">
           <div className="text-amber-400 text-4xl mb-6">⚖️</div>
           <blockquote className="text-2xl sm:text-3xl font-light text-white leading-relaxed mb-6">
-            "Justice is not a destination. It is a process, and we walk every step of it with you."
+            &ldquo;Justice is not a destination. It is a process, and we walk every step of it with you.&rdquo;
           </blockquote>
           <cite className="text-amber-400 text-sm font-semibold not-italic">
             James K. Sterling, Managing Partner

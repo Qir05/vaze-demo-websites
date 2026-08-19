@@ -98,7 +98,7 @@ export default function RestaurantPage() {
             ))}
           </div>
           <ScrollReveal className="mt-8 text-center">
-            <p className="text-stone-500 text-sm italic">Gluten-free and allergen-friendly options available. Ask your server for today's specials.</p>
+            <p className="text-stone-500 text-sm italic">Gluten-free and allergen-friendly options available. Ask your server for today&apos;s specials.</p>
           </ScrollReveal>
         </div>
       </section>
@@ -173,7 +173,7 @@ export default function RestaurantPage() {
                       <span key={j} className="text-amber-400">★</span>
                     ))}
                   </div>
-                  <p className="text-stone-300 text-sm leading-relaxed mb-5 italic">"{r.text}"</p>
+                  <p className="text-stone-300 text-sm leading-relaxed mb-5 italic">&ldquo;{r.text}&rdquo;</p>
                   <div className="text-white font-semibold text-sm">{r.name}</div>
                   <div className="text-stone-500 text-xs">Verified Guest</div>
                 </div>

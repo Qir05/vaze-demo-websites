@@ -160,7 +160,7 @@ export default function RealEstatePage() {
               </span>
             </h1>
             <p className="hero-animate-3 text-xl text-slate-300 leading-relaxed mb-8">
-              Harbor Realty connects buyers and sellers across Southern California's most
+              Harbor Realty connects buyers and sellers across Southern California&apos;s most
               desirable neighborhoods. Expert agents. Exceptional results.
             </p>
             <div className="hero-animate-4 flex flex-col sm:flex-row gap-3">

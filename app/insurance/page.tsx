@@ -118,7 +118,7 @@ export default function InsurancePage() {
         <div className="absolute inset-0 bg-blue-950/85" />
         <ScrollReveal className="relative z-10 max-w-3xl mx-auto px-4 sm:px-6 text-center">
           <p className="text-2xl sm:text-3xl font-light text-white leading-relaxed">
-            "Peace of mind is not a luxury. It is the foundation that lets you focus on what matters most."
+            &ldquo;Peace of mind is not a luxury. It is the foundation that lets you focus on what matters most.&rdquo;
           </p>
           <div className="mt-6 text-blue-300 text-sm font-semibold">ShieldPoint Insurance</div>
         </ScrollReveal>

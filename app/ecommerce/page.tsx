@@ -53,7 +53,7 @@ export default function EcommercePage() {
             </h1>
             <p className="hero-animate-3 text-xl text-slate-300 leading-relaxed mb-10">
               Nova Goods curates the best products in home, tech, and wellness. Designed for
-              modern living. Quality you can feel, prices you'll love, delivery in 2 days.
+              modern living. Quality you can feel, prices you&apos;ll love, delivery in 2 days.
             </p>
             <div className="hero-animate-4 flex flex-col sm:flex-row gap-3">
               <button className="bg-blue-600 hover:bg-blue-500 text-white font-bold px-7 py-3.5 rounded-xl transition-colors">
